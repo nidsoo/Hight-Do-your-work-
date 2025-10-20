@@ -1,0 +1,228 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    font-family: "kumbh Sans", sans-serif;
+}
+
+
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    font-family: 'Kumbh Sans', sans-serif;
+}
+
+/* Add item section */
+.Add {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.Add input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.Add input[type="text"]:focus {
+    border-color: #4CAF50;
+}
+
+/* Add button styling */
+.Add button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.Add button:hover {
+    background-color: #45a049;
+}
+
+/* Boxes container */
+.Boxes {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual zones */
+.FirstZone,
+.SecondZone {
+    flex: 1;
+    min-height: 200px;
+    padding: 15px;
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.FirstZone:hover,
+.SecondZone:hover {
+    background-color: #e8f5e9;
+    border-color: #4CAF50;
+}
+
+.item {
+    padding: 10px 15px;
+    margin: 8px 0;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: grab;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item:active {
+    cursor: grabbing;
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Highlight dragging */
+.dragging {
+    opacity: 0.6;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.Remove {
+    width: 70px;
+    height: 40px;
+    background-color: #ff4d4f;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.5s, transform 0.6s;
+    z-index: 100;
+}
+
+.Remove:hover {
+    background-color: #ff7875;
+    transform: translateX(20px);
+}
+
+.Remove.drag-over {
+    background-color: #703b3b;
+    transform: translateX(20px);
+    box-shadow: 0 0 20px rgba(255, 0, 0);
+}
+
+#Me {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    padding: 20px;
+}
+
+#Me a {
+    color: red;
+    font-style: italic;
+
+}
+
+.profile-header {
+    position: fixed;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    height: 100vh;
+    width: 0;
+    top: -1000px;
+    display: flex;
+    background-color: rgba(242, 242, 242, 0.7);
+    backdrop-filter: blur(3px);
+    padding: 15px 25px;
+    transition: 0.2s ease-in-out;
+}
+
+.profile-header.active {
+    width: 100%;
+    top: 0;
+}
+
+#close-profile:hover {
+    transform: rotate(180deg)
+}
+
+.profile-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+
+
+
+}
+
+.profile-text h2 {
+    font-size: 3rem;
+    margin: 0;
+    color: #333;
+}
+
+.profile-text p {
+    margin: 0;
+    color: #777;
+    font-size: 1.4rem;
+
+}
+
+
+.social-icons {
+    margin-top: 5px;
+
+}
+
+.social-icons a {
+    margin-right: 10px;
+    font-size: 40px;
+    text-decoration: none;
+    color: #4CAF50;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.social-icons a:hover {
+    color: #45a049;
+
+}
+
+
+#close-profile {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 4rem;
+    cursor: pointer;
+    transition: .2s all;
+
+
+}
+
+
+#close-profile:hover {
+    color: #45a049
+}
